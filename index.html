@@ -158,13 +158,12 @@
 
 <script>
     function loadPolicy() {
-        // 1. Get App Name from path (e.g., /privacy/Astro-App -> Astro App)
-        const pathParts = window.location.pathname.split('/').filter(p => p.length > 0);
-        let appName = pathParts.pop() || "the Application";
+        const params = new URLSearchParams(window.location.search);
+        // 1. Récupérer le nom de l'app (depuis ?app=...)
+        let appName = params.get('app') || "Our Application";
         appName = decodeURIComponent(appName).replace(/[-_]/g, ' ');
 
         // 2. Get Platform from search query (?platform=ios)
-        const params = new URLSearchParams(window.location.search);
         const platform = params.get('platform')?.toLowerCase();
 
         // 3. Update Text Content
