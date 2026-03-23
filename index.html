@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #374151;
+            --heading-color: #111827;
+            --bg-color: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 60px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #dbeafe;
+            color: var(--primary-color);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        h1 { color: var(--heading-color); font-size: 2.5rem; margin-bottom: 8px; line-height: 1.2; }
+        h2 { color: var(--heading-color); font-size: 1.5rem; margin-top: 40px; border-left: 4px solid var(--primary-color); padding-left: 15px; }
+        h3 { color: var(--heading-color); font-size: 1.2rem; margin-top: 25px; }
+
+        p, li { margin-bottom: 15px; }
+        ul { padding-left: 20px; }
+
+        .highlight { color: var(--primary-color); font-weight: 500; }
+
+        .updated-date { color: #6b7280; font-size: 0.95rem; margin-bottom: 40px; }
+
+        .service-list {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 8px;
+            list-style: none;
+        }
+
+        .service-list li a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #9ca3af;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 30px 20px; margin: 0; border-radius: 0; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div id="platform-badge" class="badge">Mobile App</div>
+    <h1 id="app-title">Privacy Policy</h1>
+    <div class="updated-date">Effective Date: <span id="current-date"></span></div>
+
+    <p>Welcome to <span class="highlight app-name-placeholder">our Application</span>. Your privacy is critically important to us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application on <span id="platform-name" class="highlight">mobile devices</span>.</p>
+
+    <h2>1. Introduction</h2>
+    <p>By downloading, accessing, or using <span class="app-name-placeholder"></span>, you agree to the terms of this Privacy Policy. If you do not agree with the terms of this privacy policy, please do not access the application.</p>
+
+    <h2>2. Information Collection</h2>
+    <h3>Personal Data</h3>
+    <p>We may collect personally identifiable information that you voluntarily give us when you register with the Application or when you choose to participate in various activities related to the Application. This may include your name, email address, and profile information.</p>
+
+    <h3>Derivative Data</h3>
+    <p>Information our servers automatically collect when you access the Application, such as your native actions that are integral to the Application, including interactions with other users and features.</p>
+
+    <div id="ios-specific" style="display: none;">
+        <h3>iOS Specific Permissions</h3>
+        <p>In compliance with Apple App Store policies, we may request access to your device's IDFA (Identifier for Advertisers) or other features. You can manage these permissions at any time in your iOS settings.</p>
+    </div>
+
+    <div id="android-specific" style="display: none;">
+        <h3>Android Specific Permissions</h3>
+        <p>In accordance with Google Play's Data Safety requirements, we disclose that we may collect device identifiers and usage data to ensure the app functions correctly on Android devices.</p>
+    </div>
+
+    <h2>3. Use of Your Information</h2>
+    <p>Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. We may use information collected about you via the Application to:</p>
+    <ul>
+        <li>Create and manage your account.</li>
+        <li>Improve the efficiency and operation of the Application.</li>
+        <li>Monitor and analyze usage and trends to improve user experience.</li>
+        <li>Prevent fraudulent transactions and monitor against theft.</li>
+    </ul>
+
+    <h2>4. Disclosure of Your Information</h2>
+    <p>We may share information we have collected about you in certain situations. Your information may be disclosed as follows:</p>
+    <ul>
+        <li><strong>By Law or to Protect Rights:</strong> If we believe the release of information about you is necessary to respond to legal process.</li>
+        <li><strong>Third-Party Service Providers:</strong> We may share your information with third parties that perform services for us or on our behalf.</li>
+    </ul>
+
+    <h2>5. Third-Party Services</h2>
+    <p>The Application may contain links to third-party services. We are not responsible for the privacy practices of these services. Below are the links to the privacy policies of our primary partners:</p>
+    <ul class="service-list">
+        <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
+        <li id="admob-link" style="display: none;"><a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob</a></li>
+        <li id="firebase-link" style="display: none;"><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Analytics</a></li>
+    </ul>
+
+    <h2>6. Data Security</h2>
+    <p>We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable.</p>
+
+    <h2>7. Your Rights</h2>
+    <p>Depending on your location (such as the EU or California), you may have certain rights regarding your personal data, including:</p>
+    <ul>
+        <li>The right to access the data we hold about you.</li>
+        <li>The right to request the deletion of your data.</li>
+        <li>The right to object to the processing of your data.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>Our Application does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
+    <p><strong>Email: yjkof1596@gmail.com</strong></p>
+
+    <div class="footer">
+        &copy; <span id="year"></span> <span class="app-name-placeholder"></span>. All rights reserved.
+    </div>
+</div>
+
+<script>
+    function loadPolicy() {
+        // 1. Get App Name from path (e.g., /privacy/Astro-App -> Astro App)
+        const pathParts = window.location.pathname.split('/').filter(p => p.length > 0);
+        let appName = pathParts.pop() || "the Application";
+        appName = decodeURIComponent(appName).replace(/[-_]/g, ' ');
+
+        // 2. Get Platform from search query (?platform=ios)
+        const params = new URLSearchParams(window.location.search);
+        const platform = params.get('platform')?.toLowerCase();
+
+        // 3. Update Text Content
+        document.title = `${appName} - Privacy Policy`;
+        const placeholders = document.querySelectorAll('.app-name-placeholder');
+        placeholders.forEach(el => el.textContent = appName);
+
+        document.getElementById('app-title').textContent = `Privacy Policy for ${appName}`;
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // 4. Platform Handling
+        const platformLabel = document.getElementById('platform-name');
+        const badge = document.getElementById('platform-badge');
+
+        if (platform === 'android') {
+            platformLabel.textContent = "Android (Google Play Store)";
+            badge.textContent = "Android Version";
+            document.getElementById('android-specific').style.display = 'block';
+        } else if (platform === 'ios') {
+            platformLabel.textContent = "iOS (Apple App Store)";
+            badge.textContent = "iOS Version";
+            document.getElementById('ios-specific').style.display = 'block';
+        }
+
+        // 5. Dynamic service links
+        if (params.get('ads') === 'true') document.getElementById('admob-link').style.display = 'list-item';
+        if (params.get('analytics') === 'true') document.getElementById('firebase-link').style.display = 'list-item';
+    }
+
+    window.onload = loadPolicy;
+</script>
+
+</body>
+</html>
