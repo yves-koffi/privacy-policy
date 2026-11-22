@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #374151;
+            --heading-color: #111827;
+            --bg-color: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 60px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #dbeafe;
+            color: var(--primary-color);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        h1 { color: var(--heading-color); font-size: 2.5rem; margin-bottom: 8px; line-height: 1.2; }
+        h2 { color: var(--heading-color); font-size: 1.5rem; margin-top: 40px; border-left: 4px solid var(--primary-color); padding-left: 15px; }
+        h3 { color: var(--heading-color); font-size: 1.1rem; margin-top: 25px; margin-bottom: 6px; }
+
+        p, li { margin-bottom: 12px; }
+        ul { padding-left: 20px; }
+        a { color: var(--primary-color); }
+
+        .contact {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .lang-switch { float: right; font-size: 0.9rem; }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #9ca3af;
+        }
+
+        [data-lang] { display: none; }
+        body.lang-en [data-lang="en"], body.lang-fr [data-lang="fr"] { display: block; }
+
+        @media (max-width: 768px) {
+            .container { padding: 30px 20px; margin: 0; border-radius: 0; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+<div class="container">
+    <div class="lang-switch"><a href="#" id="to-en">English</a> · <a href="#" id="to-fr">Français</a></div>
+    <div class="badge">Support</div>
+
+    <!-- English -->
+    <section data-lang="en">
+        <h1><span class="app-name-placeholder">Our Application</span> Support</h1>
+        <p>Need help? Find answers to common questions below, or contact us directly.</p>
+
+        <div class="contact">
+            <strong>Contact us:</strong> <a href="mailto:yjkof1596@gmail.com">yjkof1596@gmail.com</a><br>
+            We usually reply within 2 business days.
+        </div>
+
+        <h2>Account</h2>
+        <h3>How do I sign in?</h3>
+        <p>Open the Settings tab and tap the account header, then sign in with Apple or Google.</p>
+        <h3>How do I delete my account?</h3>
+        <p>Open the Settings tab, tap the account header at the top, then tap <em>Delete my account</em> and confirm. Your account and the data linked to it are permanently deleted from our servers and from your device.</p>
+        <p>Deleting your account does not cancel an active subscription: cancel it in your Apple Account or Google Play subscription settings.</p>
+        <p>If you can no longer access the app, email us from the address linked to your account and we will delete it for you.</p>
+
+        <h2>Subscriptions</h2>
+        <h3>How do I manage or cancel my subscription?</h3>
+        <p><strong>iPhone / iPad:</strong> Settings &gt; [your name] &gt; Subscriptions, or <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>.<br>
+        <strong>Android:</strong> Google Play &gt; Profile &gt; Payments &amp; subscriptions &gt; Subscriptions.</p>
+        <p>Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period.</p>
+        <h3>I paid but Premium is not active</h3>
+        <p>Make sure you are signed in with the same account, then open the Premium screen and tap <em>Restore your subscription</em>. If the problem persists, contact us with your purchase receipt.</p>
+
+        <h2>Cards and scanning</h2>
+        <h3>My data is missing after reinstalling the app</h3>
+        <p>Sign in with the same account and use <em>Restore</em> in the Settings tab (Premium).</p>
+        <h3>The scanner does not read a card</h3>
+        <p>Allow camera access in your device settings, use good lighting and keep the card flat inside the frame.</p>
+
+        <h2>Legal</h2>
+        <p><a class="privacy-link" href="../">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a></p>
+    </section>
+
+    <!-- Français -->
+    <section data-lang="fr">
+        <h1>Assistance <span class="app-name-placeholder">de l'application</span></h1>
+        <p>Besoin d'aide ? Retrouvez ci-dessous les réponses aux questions fréquentes, ou contactez-nous directement.</p>
+
+        <div class="contact">
+            <strong>Nous contacter :</strong> <a href="mailto:yjkof1596@gmail.com">yjkof1596@gmail.com</a><br>
+            Nous répondons généralement sous 2 jours ouvrés.
+        </div>
+
+        <h2>Compte</h2>
+        <h3>Comment me connecter ?</h3>
+        <p>Ouvrez l'onglet Réglages, touchez l'en-tête du compte, puis connectez-vous avec Apple ou Google.</p>
+        <h3>Comment supprimer mon compte ?</h3>
+        <p>Ouvrez l'onglet Réglages, touchez l'en-tête du compte en haut, puis <em>Supprimer mon compte</em> et confirmez. Votre compte et les données associées sont définitivement supprimés de nos serveurs et de votre appareil.</p>
+        <p>La suppression du compte n'annule pas un abonnement en cours : résiliez-le dans les réglages d'abonnement de votre compte Apple ou de Google Play.</p>
+        <p>Si vous n'avez plus accès à l'application, écrivez-nous depuis l'adresse liée à votre compte et nous le supprimerons pour vous.</p>
+
+        <h2>Abonnements</h2>
+        <h3>Comment gérer ou résilier mon abonnement ?</h3>
+        <p><strong>iPhone / iPad :</strong> Réglages &gt; [votre nom] &gt; Abonnements, ou <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>.<br>
+        <strong>Android :</strong> Google Play &gt; Profil &gt; Paiements et abonnements &gt; Abonnements.</p>
+        <p>Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours.</p>
+        <h3>J'ai payé mais Premium n'est pas actif</h3>
+        <p>Vérifiez que vous êtes connecté avec le même compte, puis ouvrez l'écran Premium et touchez <em>Restaurer votre abonnement</em>. Si le problème persiste, contactez-nous avec votre reçu d'achat.</p>
+
+        <h2>Cartes et scan</h2>
+        <h3>Mes données ont disparu après réinstallation</h3>
+        <p>Connectez-vous avec le même compte et utilisez <em>Restauration</em> dans l'onglet Réglages (Premium).</p>
+        <h3>Le scanner ne lit pas une carte</h3>
+        <p>Autorisez l'accès à la caméra dans les réglages de l'appareil, utilisez un bon éclairage et gardez la carte à plat dans le cadre.</p>
+
+        <h2>Mentions légales</h2>
+        <p><a class="privacy-link" href="../">Politique de confidentialité</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d'utilisation (EULA)</a></p>
+    </section>
+
+    <div class="footer">
+        &copy; <span id="year"></span> <span class="app-name-placeholder"></span>. All rights reserved.
+    </div>
+</div>
+
+<script>
+    function setLang(lang) {
+        document.body.className = 'lang-' + lang;
+        document.documentElement.lang = lang;
+    }
+
+    function loadSupport() {
+        const params = new URLSearchParams(window.location.search);
+        const appName = params.get('app') ? decodeURIComponent(params.get('app')).replace(/[-_]/g, ' ') : null;
+
+        if (appName) {
+            document.title = `${appName} - Support`;
+            document.querySelectorAll('.app-name-placeholder').forEach(el => el.textContent = appName);
+        }
+
+        // Le lien vers la politique garde les mêmes paramètres (app, platform).
+        document.querySelectorAll('.privacy-link').forEach(a => a.href = '../' + window.location.search);
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const requested = params.get('lang') || (navigator.language || 'en').slice(0, 2);
+        setLang(requested === 'fr' ? 'fr' : 'en');
+
+        document.getElementById('to-en').onclick = e => { e.preventDefault(); setLang('en'); };
+        document.getElementById('to-fr').onclick = e => { e.preventDefault(); setLang('fr'); };
+    }
+
+    window.onload = loadSupport;
+</script>
+
+</body>
+</html>
